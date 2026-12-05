@@ -1,0 +1,10 @@
+{
+  "name": "CalculaTodo — Calculadoras gratuitas",
+  "short_name": "CalculaTodo",
+  "description": "Calculadoras gratuitas para matemática, finanzas y vida cotidiana.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#f6f8fc",
+  "icons": [{"src":"/assets/favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
